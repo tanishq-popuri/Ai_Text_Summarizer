@@ -1,0 +1,13 @@
+torch>=2.0.0
+transformers>=4.30.0
+datasets>=2.14.0
+rouge-score>=0.1.2
+nltk>=3.8.1
+tensorboard>=2.14.0
+gradio>=4.0.0
+evaluate>=0.4.0
+sentencepiece>=0.1.99
+accelerate>=0.24.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+numpy>=1.24.0
